@@ -1,6 +1,3 @@
-import React, { useContext } from 'react';
-import { UserContext } from '../Context/UserContext';
-
 const AdminPanel = () => {
   const { users } = useContext(UserContext);  // קבלת רשימת המשתמשים
 
